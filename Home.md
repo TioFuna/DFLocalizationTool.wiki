@@ -1,5 +1,13 @@
 ### Welcome to the DFLocalizationTool wiki!
 
+#### Requeriments:
+
+* Java installed or install it ([JAVA](https://www.java.com/))
+
+#### Start:
+
+* Download the .jar file from lastest [release](https://github.com/TioFuna/DFLocalizationTool/releases) and run it.
+
 #### Some Instructions:
 
 * Pick file **'Dwarf Fortress.exe'** to find path base.
